@@ -67,6 +67,7 @@ draft: false
 研究以外の受賞は[プロフィール](../profile#主な受賞等)をご覧ください。
 |         |                                                                |
 | :------ | :------------------------------------------------------------- |
+| 2027.03 | IEEE SPS Japan Student Journal Paper Award                     |
 | 2026.03 | 電気通信普及財団 海外渡航旅費援助 (ICASSP 2026)                |
 | 2026.03 | IEEE SPS Japan Student Conference Paper Award                  |
 | 2025.09 | 第20回YANSシンポジウム スポンサー賞 (PKSHA Technology 賞)      |
