@@ -45,3 +45,14 @@ The University of Tokyo
 | Nov. 2021 - May. 2022 | [Preferred Robotics Inc.](https://www.pfrobotics.jp/) Part-time Engineer                   |
 | Dec. 2020 - Oct. 2021 | [Preferred Networks Inc.](https://www.preferred.jp/en/) Part-time Engineer                 |
 
+## Academic Service
+
+### Conference Reviewer
+
+- ICASSP (2025–2027)
+- IJCNN (2025)
+- INTERSPEECH (2026)
+
+### Journal Reviewer
+
+- IEEE Access (2026)
