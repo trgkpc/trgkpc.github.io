@@ -47,6 +47,18 @@ seki-kentaro922[at]g.ecc.u-tokyo.ac.jp
 | 2021.11 - 2022.05 | [株式会社 Preferred Robotics](https://www.pfrobotics.jp/) Part-time Engineer               |
 | 2020.12 - 2021.10 | [株式会社 Preferred Networks](https://www.preferred.jp/ja/) Part-time Engineer             |
 
+## 学会活動歴
+
+### 国際会議の査読
+
+- ICASSP（2025–2027年）
+- IJCNN（2025年）
+- INTERSPEECH（2026年）
+
+### 論文誌の査読
+
+- IEEE Access（2026年）
+
 ## 資格等
 
 |         |                                                                |
